@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Saved user profiles (step 8)
+profiles/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
