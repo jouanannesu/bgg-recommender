@@ -1,4 +1,5 @@
 """Load the BGG dataset and split it into game info and features."""
+"""The usual formula is called IDF, short for "inverse document frequency."""
 
 from pathlib import Path
 import pandas as pd
