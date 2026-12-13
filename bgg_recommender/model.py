@@ -41,3 +41,9 @@ def build_user_profile(vectors, ratings):
 
     profile = profile / np.sqrt((profile ** 2).sum())
     return profile
+
+def recommend(vectors, profile, rated_ids, n=10):
+    """Return the top-n game IDs and scores, excluding games already rated."""
+    scores = vectors.dot(profile)
+    scores = scores.drop(index=list(rated_ids))
+    return scores.sort_values(ascending=0).head(10)
